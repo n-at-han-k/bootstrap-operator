@@ -1,5 +1,7 @@
 # bootstrap-operator
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/n-at-han-k/bootstrap-operator)
+
 A Kubernetes operator for bootstrapping git repositories, container registries, and Nix-based image builds.
 
 ## Custom Resources
